@@ -1,24 +1,24 @@
 {
     "metadata": {
-        "last_updated": "2026-12-03T11:07:10.796894",
+        "last_updated": "2026-12-04T07:39:31.278331",
         "status": "success"
     },
     "market": {
-        "exchange_rate": 1326.769574,
+        "exchange_rate": 1319.701788,
         "stocks": {
-            "AAPL": 350.95,
-            "TSLA": 424.59,
-            "NVDA": 151.72,
-            "005930.KS": 201000.0,
-            "MSFT": 476.54,
-            "GOOGL": 291.63
+            "AAPL": 346.85,
+            "TSLA": 424.76,
+            "NVDA": 150.57,
+            "005930.KS": 188800.0,
+            "MSFT": 467.11,
+            "GOOGL": 291.71
         },
         "crypto": {
-            "BITCOIN": 53003,
-            "ETHEREUM": 1522.27,
-            "SOLANA": 64.5,
-            "RIPPLE": 0.876672,
-            "CARDANO": 0.136276
+            "BITCOIN": 51257,
+            "ETHEREUM": 1553.16,
+            "SOLANA": 67.5,
+            "RIPPLE": 0.841471,
+            "CARDANO": 0.139453
         }
     }
 }
