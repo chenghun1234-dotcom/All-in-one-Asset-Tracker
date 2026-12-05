@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "last_updated": "2026-12-05T06:59:40.776992",
+        "last_updated": "2026-12-05T16:17:49.958993",
         "status": "success"
     },
     "market": {
@@ -14,11 +14,11 @@
             "GOOGL": 285.39
         },
         "crypto": {
-            "BITCOIN": 44923,
-            "ETHEREUM": 1406.87,
-            "SOLANA": 57.62,
-            "RIPPLE": 0.742159,
-            "CARDANO": 0.121764
+            "BITCOIN": 42367,
+            "ETHEREUM": 1292.41,
+            "SOLANA": 54.27,
+            "RIPPLE": 0.712192,
+            "CARDANO": 0.116629
         }
     }
 }
